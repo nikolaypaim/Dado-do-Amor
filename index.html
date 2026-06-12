@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dado do Amor 💖</title>
+    <style>
+
+        button {
+            padding: 12px 25px;
+            border: none;
+            border-radius: 10px;
+            background-color: azure;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        button:hover {
+            background: #00d4de;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0, 212, 222, 0.5);
+        }
+        button:active {
+            transform: scale(0.95);
+        }
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #b103a8, #8f0094);
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+    </style>
+</head>
+<body>
+
+    <h1>Jogo do Dado para Gabrielly 🎲💖</h1>
+    <p id="mensagem">Clique no botão para jogar o dado!</p>
+    <button onclick="jogarDado()">Jogar</button>
+
+    <script>
+        const mensagens = [
+            "Gabrielly, você é simplesmente maravilhosa 💖",
+            "Seu sorriso ilumina qualquer dia ✨",
+            "Você é a garota mais linda que existe 😍",
+            "Gabrielly, seus olhos são encantadores 🌟",
+            "Você tem uma beleza única 💕",
+            "Gabrielly, você é perfeita do jeitinho que é 💫",
+            "Seu jeito é incrivelmente especial 💗",
+            "Você faz o mundo ficar mais bonito 🌈",
+            "Gabrielly, você é um verdadeiro encanto 🌹",
+            "Sua presença é tudo de bom 💞",
+            "Você é incrível em todos os sentidos 💓",
+            "Gabrielly, você merece o melhor sempre 🌍",
+            "Sua beleza vai além do que se vê ✨",
+            "Você é especial de verdade 💖",
+            "Gabrielly, você encanta só de existir 😍",
+            "Seu olhar tem algo mágico 💫",
+            "Você é simplesmente linda 💕",
+            "Gabrielly, você alegra qualquer momento ☀️",
+            "Você é puro charme 💗",
+            "Gabrielly, você é absolutamente perfeita 🌷"
+        ];
+
+        function jogarDado() {
+            let resultado = Math.floor(Math.random() * 20); // 0 a 19
+
+            document.getElementById("mensagem").innerText =
+                `🎲 Você tirou ${resultado + 1}!\n${mensagens[resultado]}`;
+        }
+    </script>
+    
+</body>
+</html>
